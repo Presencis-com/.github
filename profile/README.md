@@ -1,47 +1,69 @@
-# Presencis Ltd
+# Presencis
 
-**Independent Software Foundry · Scotland, UK**
+**Independent Deep-Tech Engineering Lab · Operating Globally**
 
-Presencis Ltd (`SC892833`) is an independent Scottish software research studio and foundry building fast, local-first software governed by our public [Good Actor Charter](https://presencis.com/charter/) — shipped through dedicated, independently operated [product houses](https://presencis.com/studio/).
+Presencis builds machine-checked formal verification systems, deterministic native runtimes, post-quantum cryptographic APIs, open interchange standards, and local-first creative platforms — governed by our public [Good Actor Charter](https://presencis.dev/charter/).
 
-This GitHub organisation hosts our open **Apache-2.0** standards, offline cryptographic verifiers, and public research datasets.
+This GitHub organisation hosts our open **Apache-2.0** specifications, JSON Schemas, offline cryptographic verifiers, zero-egress CI tooling, machine-checked Lean proofs, and primary-source-cited research datasets.
 
 ## Canonical Surfaces
 
-- **Foundry Home:** https://presencis.com/
-- **Product Houses (Studio):** https://presencis.com/studio/
-- **Good Actor Charter:** https://presencis.com/charter/
-- **About & Statutory Record:** https://presencis.com/about/ · https://presencis.com/legal/
-- **Hugging Face:** https://huggingface.co/presencis
-- **npm Scope:** `@presencis` (`https://www.npmjs.com/org/presencis`)
+- **R&D, APIs & Open Standards:** https://presencis.dev/ (`Accept: text/markdown` & `/llms.txt` supported)
+- **Hard-Problem Commissions (`from $10k (£8k / €9k)` Feasibility Sprints):**
+  - [Commissions Hub](https://presencis.dev/commissions/)
+  - [01 · Discovery & Combinatorial Optimization](https://presencis.dev/commissions/discovery/)
+  - [02 · Custom Compilers, Runtimes & Native Systems](https://presencis.dev/commissions/compilers-runtimes/)
+  - [03 · Formal Verification, PQC & AI Assurance](https://presencis.dev/commissions/formal-verification/)
+  - [04 · Studio Pipelines, 3D Bridges & Interactive Worlds](https://presencis.dev/commissions/creative-pipelines/)
+- **Hosted Verification APIs & MCP:** [API Library (`30` live dual-signed APIs)](https://presencis.dev/apis/) · [Developer Console](https://console.presencis.dev/login) · [`@presencis/mcp` (`58` MCP tools)](https://www.npmjs.com/package/@presencis/mcp)
+- **Open Verification Suite & Schemas:** [Open Specifications](https://presencis.dev/specs/) · [7 BOM & Receipt JSON Schemas (SchemaStore `#7009`)](https://presencis.dev/schemas/) · [Offline WASM Verifier](https://presencis.dev/verify/) · [TFPAK001 Pack Contract](https://presencis.dev/cartridges/)
+- **Verified Proof Ledger & Technical Papers:** [Proof Ledger](https://presencis.dev/proofs/) · [`ledger.json`](https://presencis.dev/ledger.json) · [Private Corpus Commitment](https://presencis.dev/corpus-anchor.json) · [Technical Papers](https://presencis.dev/papers/)
+- **Platforms:** [Presencis Creative OS](https://presencis.com/) · [Creative OS Live 2.75D Showroom & Apps](https://presencis.app/) · [Presencis Clinical OS](https://presencis.dev/clinical-os/) *(synthetic-hospital demonstrator; not approved for live clinical production)*
+- **Licensing, Charter & Legal:** [Enterprise Licensing](https://presencis.dev/licensing/) · [Good Actor Charter](https://presencis.dev/charter/) · [About](https://presencis.dev/about/) · [Legal (`Presencis Ltd · SC892833`)](https://presencis.com/legal/)
+- **Registries:** [Hugging Face (`huggingface.co/presencis`)](https://huggingface.co/presencis) · [npm (`@presencis`)](https://www.npmjs.com/org/presencis)
 
-## Active Open Standards & Research Repositories
+## Active Open Standards, Tooling & Research Repositories
 
 | Asset | Platform | Location | Purpose |
 | --- | --- | --- | --- |
-| `.github` | GitHub | https://github.com/Presencis-com/.github | Organisation profile, coordinated disclosure (`SECURITY.md`), Apache-2.0 licence |
-| `bom-schemas` (`@presencis/bom-schemas`) | GitHub / npm / SchemaStore | https://github.com/Presencis-com/bom-schemas | JSON Schema Draft 2020-12 + Zod validators for AI-BOM, CBOM, and VSBOM manifests |
-| `halo-verify` (`@presencis/halo-verify`) | GitHub / npm | https://github.com/Presencis-com/halo-verify | Zero-egress offline `Ed25519` + FIPS 204 `ML-DSA-65` signature, evidence & receipt verifier |
-| `health-data-access-atlas` | GitHub / Hugging Face | https://github.com/Presencis-com/health-data-access-atlas | Primary-source-cited atlas of 11 global health-data secondary-use gateways (zero patient data) |
-| `posture-receipt-inspector` | Hugging Face Space | https://huggingface.co/spaces/presencis/posture-receipt-inspector | Zero-egress client-side browser verifier for BOM manifests and signed receipts |
-| `health-data-access-explorer` | Hugging Face Space | https://huggingface.co/spaces/presencis/health-data-access-explorer | Static browser explorer for the 11-gateway health-data access atlas & synthetic inclusivity schema |
+| `verify-action` | GitHub Actions | https://github.com/Presencis-com/verify-action | Zero-egress CI Action for Presencis BOM/receipt schemas, CycloneDX/SPDX CRA Reality Check, and offline `TFPAK001` verification |
+| `bom-schemas` (`@presencis/bom-schemas`) | GitHub / npm / SchemaStore | https://github.com/Presencis-com/bom-schemas | Seven Draft 2020-12 JSON Schemas + Zod validators (`AI-BOM`, `CBOM`, `VSBOM`, `Living VSBOM`, `BOM Composition`, `LIP-COMPUTE`, `Metered Receipt`) |
+| `halo-verify` (`@presencis/halo-verify`) | GitHub / npm | https://github.com/Presencis-com/halo-verify | Zero-egress offline `Ed25519` + FIPS 204 `ML-DSA-65` dual-signature receipt and evidence verifier |
+| `formal-proofs` | GitHub / Lean | https://github.com/Presencis-com/formal-proofs | Machine-checked Lean proofs & disproofs of open mathematical conjectures (`0 sorry`, `0 native_decide`, standard axioms only) |
+| `health-data-access-atlas` | GitHub / Hugging Face | https://github.com/Presencis-com/health-data-access-atlas | Primary-source-cited atlas of 11 global health-data secondary-use AI gateways + synthetic inclusivity schema (zero patient data) |
+| `verified-proof-ledger` | Hugging Face Dataset | https://huggingface.co/datasets/presencis/verified-proof-ledger | Machine-checked Proof Ledger dataset, Zenodo DOIs, and verification schema references |
+| `open-verification-schemas` | Hugging Face Dataset | https://huggingface.co/datasets/presencis/open-verification-schemas | All 7 SchemaStore `#7009` Open Verification Suite Draft 2020-12 JSON Schemas + `schemas.jsonl` |
+| `posture-receipt-inspector` | Hugging Face Space | https://huggingface.co/spaces/presencis/posture-receipt-inspector | Zero-egress browser verifier for BOM manifests and signed receipts |
+| `health-data-access-explorer` | Hugging Face Space | https://huggingface.co/spaces/presencis/health-data-access-explorer | Static browser explorer for the 11-gateway health-data access atlas |
 
-*(Earlier regulatory corpus and static endpoint-scanning prototypes remain archived in read-only Apache-2.0 repositories for historical reproducibility.)*
+*(Earlier regulatory crosswalk and static endpoint-scanning prototypes remain archived in read-only Apache-2.0 repositories for historical reproducibility.)*
 
-## Install
+## Open Specifications & Archival DOIs (Zenodo)
 
+- **LIVING-VSBOM 1.0:** https://presencis.dev/specs/living-vsbom/ · DOI [`10.5281/zenodo.25585310`](https://doi.org/10.5281/zenodo.25585310)
+- **LIP-COMPUTE 1.0:** https://presencis.dev/specs/lip-compute/ · DOI [`10.5281/zenodo.25585394`](https://doi.org/10.5281/zenodo.25585394)
+- **PRESENCIS-METERED-RECEIPT 1.0:** https://presencis.dev/specs/metered-receipt/ · DOI [`10.5281/zenodo.25585412`](https://doi.org/10.5281/zenodo.25585412)
+- **LIP-MANIFEST 1.0:** https://presencis.dev/specs/lip/
+- **`@presencis/verify` Offline WASM Verifier:** https://presencis.dev/verify/ · DOI [`10.5281/zenodo.25585459`](https://doi.org/10.5281/zenodo.25585459)
+
+## Install & Headless Agent Access
+
+[![npm @presencis/mcp](https://img.shields.io/npm/v/@presencis/mcp?label=%40presencis%2Fmcp)](https://www.npmjs.com/package/@presencis/mcp)
+[![npm @presencis/verify](https://img.shields.io/npm/v/@presencis/verify?label=%40presencis%2Fverify)](https://www.npmjs.com/package/@presencis/verify)
 [![npm @presencis/bom-schemas](https://img.shields.io/npm/v/@presencis/bom-schemas?label=%40presencis%2Fbom-schemas)](https://www.npmjs.com/package/@presencis/bom-schemas)
 [![npm @presencis/halo-verify](https://img.shields.io/npm/v/@presencis/halo-verify?label=%40presencis%2Fhalo-verify)](https://www.npmjs.com/package/@presencis/halo-verify)
 
 ```bash
-npm i @presencis/bom-schemas   # AI-BOM / CBOM / VSBOM JSON Schema 2020-12 + Zod validators
-npm i @presencis/halo-verify   # offline Ed25519 + FIPS 204 ML-DSA-65 receipt verifier
+npx -y @presencis/mcp          # MCP server & headless CLI across 30 live dual-signed APIs (58 tools)
+npm i @presencis/verify        # 128 KB zero-import WASM Ed25519 + ML-DSA-65 offline verifier
+npm i @presencis/bom-schemas   # 7 Draft 2020-12 BOM & receipt JSON Schemas + Zod validators
+npm i @presencis/halo-verify   # offline Ed25519 + FIPS 204 ML-DSA-65 receipt & chain verifier
 ```
 
 ## Security & Licensing
 
-All repositories and datasets listed above are released under the **Apache License 2.0**. Report security vulnerabilities to **security@presencis.com** — see [SECURITY.md](https://github.com/Presencis-com/.github/blob/main/SECURITY.md).
+All open repositories and datasets listed above are released under the **Apache License 2.0**. Report security vulnerabilities to **security@presencis.com** — see [SECURITY.md](https://github.com/Presencis-com/.github/blob/main/SECURITY.md).
 
 ## Links
 
-[Foundry](https://presencis.com/) · [Good Actor Charter](https://presencis.com/charter/) · [Studio](https://presencis.com/studio/) · [LinkedIn](https://www.linkedin.com/company/presencis) · [Hugging Face](https://huggingface.co/presencis) · [npm](https://www.npmjs.com/org/presencis)
+[presencis.dev](https://presencis.dev/) · [Commissions](https://presencis.dev/commissions/) · [APIs](https://presencis.dev/apis/) · [Proof Ledger](https://presencis.dev/proofs/) · [Creative OS](https://presencis.com/) · [Good Actor Charter](https://presencis.dev/charter/) · [Hugging Face](https://huggingface.co/presencis) · [npm](https://www.npmjs.com/org/presencis)
