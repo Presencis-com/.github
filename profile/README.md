@@ -44,7 +44,7 @@ This GitHub organisation hosts our open **Apache-2.0** specifications, JSON Sche
 - **LIP-COMPUTE 1.0:** https://presencis.dev/specs/lip-compute/ · DOI [`10.5281/zenodo.25585394`](https://doi.org/10.5281/zenodo.25585394)
 - **PRESENCIS-METERED-RECEIPT 1.0:** https://presencis.dev/specs/metered-receipt/ · DOI [`10.5281/zenodo.25585412`](https://doi.org/10.5281/zenodo.25585412)
 - **LIP-MANIFEST 1.0:** https://presencis.dev/specs/lip/ · DOI [`10.5281/zenodo.25573462`](https://doi.org/10.5281/zenodo.25573462)
-- **PROOF-TILE 1.0:** https://presencis.dev/specs/proof-tile/ *(200 pinned formally verified integer-and-boolean rules with fail-closed `refuse_liquid` semantics)*
+- **DECISION-GATE 1.0:** https://presencis.dev/specs/decision-gate/ *(open deterministic decision-gate specification with 200 pinned formally verified integer-and-boolean rules and fail-closed `refuse_out_of_domain` semantics)*
 - **`@presencis/verify` Offline WASM Verifier:** https://presencis.dev/verify/ · DOI [`10.5281/zenodo.25585459`](https://doi.org/10.5281/zenodo.25585459)
 
 ## Install & Headless Agent Access
