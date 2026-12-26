@@ -12,7 +12,7 @@ We acknowledge a report within 3 business days and send a triage update within 1
 
 ## Scope
 
-In scope: the public Presencis repositories (this profile, the bill-of-materials schemas, the offline verifier) and the public datasets we publish under huggingface.co/presencis.
+In scope: the public Presencis repositories (`Presencis-com/.github`, `verify-action`, `bom-schemas`, `halo-verify`, `formal-proofs`, `health-data-access-atlas`), our `@presencis` npm packages (`@presencis/mcp`, `@presencis/verify`, `@presencis/bom-schemas`, `@presencis/halo-verify`), the public datasets we publish under `huggingface.co/presencis`, and the public web/API surfaces at `presencis.dev`, `api.presencis.dev`, `presencis.com`, and `presencis.app`.
 
 Out of scope:
 
@@ -24,3 +24,5 @@ Out of scope:
 ## Disclosure
 
 We prefer coordinated disclosure. We credit reporters who want credit, after a fix is public.
+
+Canonical security metadata: https://presencis.dev/.well-known/security.txt
