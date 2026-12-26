@@ -15,10 +15,10 @@ This GitHub organisation hosts our open **Apache-2.0** specifications, JSON Sche
   - [02 · Custom Compilers, Runtimes & Native Systems](https://presencis.dev/commissions/compilers-runtimes/)
   - [03 · Formal Verification, PQC & AI Assurance](https://presencis.dev/commissions/formal-verification/)
   - [04 · Studio Pipelines, 3D Bridges & Interactive Worlds](https://presencis.dev/commissions/creative-pipelines/)
-- **Hosted Verification APIs & MCP:** [API Library (`30` live dual-signed APIs)](https://presencis.dev/apis/) · [Developer Console](https://console.presencis.dev/login) · [`@presencis/mcp` (`58` MCP tools)](https://www.npmjs.com/package/@presencis/mcp)
+- **Hosted Verification APIs & MCP:** [API Library (`35` live dual-signed APIs · `68` families)](https://presencis.dev/apis/) · [Developer Console](https://console.presencis.dev/login) · [`@presencis/mcp` (`63` MCP tools)](https://www.npmjs.com/package/@presencis/mcp)
 - **Open Verification Suite & Schemas:** [Open Specifications](https://presencis.dev/specs/) · [7 BOM & Receipt JSON Schemas (SchemaStore `#7009`)](https://presencis.dev/schemas/) · [Offline WASM Verifier](https://presencis.dev/verify/) · [TFPAK001 Pack Contract](https://presencis.dev/cartridges/)
 - **Verified Proof Ledger & Technical Papers:** [Proof Ledger](https://presencis.dev/proofs/) · [`ledger.json`](https://presencis.dev/ledger.json) · [Private Corpus Commitment](https://presencis.dev/corpus-anchor.json) · [Technical Papers](https://presencis.dev/papers/)
-- **Platforms:** [Presencis Creative OS](https://presencis.com/) · [Creative OS Live 2.75D Showroom & Apps](https://presencis.app/) · [Presencis Clinical OS](https://presencis.dev/clinical-os/) *(synthetic-hospital demonstrator; not approved for live clinical production)*
+- **Platforms:** [Presencis Creative OS](https://presencis.com/) · [Creative OS Live 2.75D Showroom & Apps](https://presencis.app/) · [Presencis Workspace OS](https://presencis.dev/workspace-os/) *(white-label Class C OEM sovereign office platform; private OEM licensing)* · [Presencis Clinical OS](https://presencis.dev/clinical-os/) *(synthetic-hospital demonstrator; not approved for live clinical production)*
 - **Licensing, Charter & Legal:** [Enterprise Licensing](https://presencis.dev/licensing/) · [Good Actor Charter](https://presencis.dev/charter/) · [About](https://presencis.dev/about/) · [Legal (`Presencis Ltd · SC892833`)](https://presencis.com/legal/)
 - **Registries:** [Hugging Face (`huggingface.co/presencis`)](https://huggingface.co/presencis) · [npm (`@presencis`)](https://www.npmjs.com/org/presencis)
 
@@ -43,7 +43,8 @@ This GitHub organisation hosts our open **Apache-2.0** specifications, JSON Sche
 - **LIVING-VSBOM 1.0:** https://presencis.dev/specs/living-vsbom/ · DOI [`10.5281/zenodo.25585310`](https://doi.org/10.5281/zenodo.25585310)
 - **LIP-COMPUTE 1.0:** https://presencis.dev/specs/lip-compute/ · DOI [`10.5281/zenodo.25585394`](https://doi.org/10.5281/zenodo.25585394)
 - **PRESENCIS-METERED-RECEIPT 1.0:** https://presencis.dev/specs/metered-receipt/ · DOI [`10.5281/zenodo.25585412`](https://doi.org/10.5281/zenodo.25585412)
-- **LIP-MANIFEST 1.0:** https://presencis.dev/specs/lip/
+- **LIP-MANIFEST 1.0:** https://presencis.dev/specs/lip/ · DOI [`10.5281/zenodo.25573462`](https://doi.org/10.5281/zenodo.25573462)
+- **PROOF-TILE 1.0:** https://presencis.dev/specs/proof-tile/ *(200 pinned formally verified integer-and-boolean rules with fail-closed `refuse_liquid` semantics)*
 - **`@presencis/verify` Offline WASM Verifier:** https://presencis.dev/verify/ · DOI [`10.5281/zenodo.25585459`](https://doi.org/10.5281/zenodo.25585459)
 
 ## Install & Headless Agent Access
@@ -54,7 +55,7 @@ This GitHub organisation hosts our open **Apache-2.0** specifications, JSON Sche
 [![npm @presencis/halo-verify](https://img.shields.io/npm/v/@presencis/halo-verify?label=%40presencis%2Fhalo-verify)](https://www.npmjs.com/package/@presencis/halo-verify)
 
 ```bash
-npx -y @presencis/mcp          # MCP server & headless CLI across 30 live dual-signed APIs (58 tools)
+npx -y @presencis/mcp          # MCP server & headless CLI across 35 live dual-signed APIs (63 tools)
 npm i @presencis/verify        # 128 KB zero-import WASM Ed25519 + ML-DSA-65 offline verifier
 npm i @presencis/bom-schemas   # 7 Draft 2020-12 BOM & receipt JSON Schemas + Zod validators
 npm i @presencis/halo-verify   # offline Ed25519 + FIPS 204 ML-DSA-65 receipt & chain verifier
