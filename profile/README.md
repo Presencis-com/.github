@@ -26,6 +26,7 @@ This GitHub organisation hosts our open **Apache-2.0** specifications, JSON Sche
 
 | Asset | Platform | Location | Purpose |
 | --- | --- | --- | --- |
+| `presencis-mcp` (`@presencis/mcp`) | GitHub / npm / MCP | https://github.com/Presencis-com/presencis-mcp | Official MCP server & headless CLI for the Presencis Global API Platform with offline Ed25519 + ML-DSA-65 WASM receipt verification |
 | `verify-action` | GitHub Actions | https://github.com/Presencis-com/verify-action | Zero-egress CI Action for Presencis BOM/receipt schemas, CycloneDX/SPDX CRA Reality Check, and offline `TFPAK001` verification |
 | `bom-schemas` (`@presencis/bom-schemas`) | GitHub / npm / SchemaStore | https://github.com/Presencis-com/bom-schemas | Seven Draft 2020-12 JSON Schemas + Zod validators (`AI-BOM`, `CBOM`, `VSBOM`, `Living VSBOM`, `BOM Composition`, `LIP-COMPUTE`, `Metered Receipt`) |
 | `halo-verify` (`@presencis/halo-verify`) | GitHub / npm | https://github.com/Presencis-com/halo-verify | Zero-egress offline `Ed25519` + FIPS 204 `ML-DSA-65` dual-signature receipt and evidence verifier |
